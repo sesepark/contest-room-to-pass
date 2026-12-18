@@ -1,0 +1,185 @@
+motie2023:
+  type: web
+  title: "Opening the era of outdoor mobile robots: amended Intelligent Robots Act in force, delivery and patrol by robots allowed (실외이동로봇 시대 개막), press release with annex"
+  author: ["Ministry of Trade Industry and Energy", "Korean National Police Agency"]
+  date: 2023-11-16
+  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/9c5b4ef1c80d2a9d6887a42499181567/9a9db098b587ee18b321c826f3707a49
+ira2023:
+  type: web
+  title: "Intelligent Robots Development and Distribution Promotion Act (지능형 로봇 개발 및 보급 촉진법), Act No. 19412, Chapter V-2, Article 40-2; and the Notice on Operating-Safety Certification of Outdoor Mobile Robots, Annex 3; in force 17 November 2023"
+  author: "Republic of Korea"
+  date: 2023
+  url: https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20231117&lsiSeq=251027&urlMode=lsInfoP
+rta2023:
+  type: web
+  title: "Road Traffic Act (도로교통법), Act No. 19158, Article 2(10) and 2(21-3); in force 19 October 2023"
+  author: "Republic of Korea"
+  date: 2023
+  url: https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=250023
+bfrule:
+  type: web
+  title: "Enforcement Rule of the Act on Guarantee of Promotion of Convenience of Persons with Disabilities, the Aged, and Pregnant Women (장애인·노인·임산부 등의 편의증진 보장에 관한 법률 시행규칙), Annex 1, item 1(a): access routes"
+  author: "Ministry of Health and Welfare"
+  date: 2022
+  url: https://www.law.go.kr/LSW/flDownload.do?flSeq=117790979&gubun=
+roadrule:
+  type: web
+  title: "Rules on the Structure and Facility Standards of Roads (도로의 구조·시설 기준에 관한 규칙), Article 16(3)–(4): sidewalks"
+  author: "Ministry of Land Infrastructure and Transport"
+  date: 2021
+  url: https://law.go.kr/LSW/lsInfoP.do?lsiSeq=286673
+sidewalkguide:
+  type: web
+  title: "Guidelines for the Installation and Management of Sidewalks (보도 설치 및 관리 지침), MOLIT Established Rule No. 321"
+  author: "Ministry of Land Infrastructure and Transport"
+  date: 2021-07-23
+  url: https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?gubun=&idx=16951
+ada2010:
+  type: report
+  title: "2010 ADA Standards for Accessible Design, Sections 304.3, 403.5.1 and 403.5.3"
+  author: "U.S. Department of Justice"
+  date: 2010
+  url: https://www.ada.gov/law-and-regs/design-standards/2010-stds/
+seouldata:
+  type: web
+  title: "Seoul sidewalk statistics (서울시 보도통계자료), Seoul Open Data Plaza dataset OA-22240"
+  author: "Seoul Metropolitan Government"
+  url: https://data.seoul.go.kr/dataList/OA-22240/F/1/datasetView.do
+chi2024:
+  type: article
+  title: "Co-design Accessible Public Robots: Insights from People with Mobility Disability, Robotic Practitioners and Their Collaborations"
+  author: ["Han, Howard Ziyu", "Li, Franklin Mingzhe", "Baca Vazquez, Alesandra", "Byrne, Daragh", "Martelaro, Nikolas", "Fox, Sarah E."]
+  date: 2024
+  page-range: 1-20
+  parent:
+    type: proceedings
+    title: Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (Article 592)
+  serial-number:
+    doi: 10.1145/3613904.3642875
+robotability:
+  type: article
+  title: "The Robotability Score: Enabling Harmonious Robot Navigation on Urban Streets"
+  author: ["Franchi, Matthew", "Parreira, Maria Teresa", "Bu, Fanjun", "Ju, Wendy"]
+  date: 2025
+  parent:
+    type: proceedings
+    title: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (Article 737)
+  serial-number:
+    doi: 10.1145/3706598.3714009
+kth2025:
+  type: article
+  title: "Leveraging Sidewalk Robots for Walkability-Related Analyses"
+  author: ["Tong, Xing", "Simoni, Michele D.", "Arfvidsson, Kaj Munhoz", "Mårtensson, Jonas"]
+  date: 2025
+  parent:
+    type: repository
+    title: arXiv preprint 2507.12148
+  serial-number:
+    doi: 10.48550/arXiv.2507.12148
+gehrke2023:
+  type: article
+  title: "Observed Sidewalk Autonomous Delivery Robot Interactions with Pedestrians and Bicyclists"
+  author: ["Gehrke, Steven R.", "Phair, Christopher D.", "Russo, Brendan J.", "Smaglik, Edward J."]
+  date: 2023
+  parent:
+    type: periodical
+    title: Transportation Research Interdisciplinary Perspectives
+    volume: 18
+  page-range: 100789
+  serial-number:
+    doi: 10.1016/j.trip.2023.100789
+weinberg2023:
+  type: article
+  title: "Sharing the Sidewalk: Observing Delivery Robot Interactions with Pedestrians during a Pilot in Pittsburgh, PA"
+  author: ["Weinberg, David", "Dwyer, Healy", "Fox, Sarah E.", "Martelaro, Nikolas"]
+  date: 2023
+  parent:
+    type: periodical
+    title: Multimodal Technologies and Interaction
+    volume: 7
+    issue: 5
+  page-range: 53
+  serial-number:
+    doi: 10.3390/mti7050053
+alverhed2024:
+  type: article
+  title: "Autonomous Last-Mile Delivery Robots: A Literature Review"
+  author: ["Alverhed, Elin", "Hellgren, Simon", "Isaksson, Hanna", "Olsson, Lisa", "Palmqvist, Hanna", "Flodén, Jonas"]
+  date: 2024
+  parent:
+    type: periodical
+    title: European Transport Research Review
+    volume: 16
+  page-range: 4
+  serial-number:
+    doi: 10.1186/s12544-023-00629-7
+projectsidewalk:
+  type: article
+  title: "Project Sidewalk: A Web-based Crowdsourcing Tool for Collecting Sidewalk Accessibility Data at Scale"
+  author: ["Saha, Manaswi", "Saugstad, Michael", "Maddali, Hanuma Teja", "Zeng, Aileen", "Holland, Ryan", "Bower, Steven", "Dash, Aditya", "Chen, Sage", "Li, Anthony", "Hara, Kotaro", "Froehlich, Jon E."]
+  date: 2019
+  page-range: 1-14
+  parent:
+    type: proceedings
+    title: Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems (Paper 62)
+  serial-number:
+    doi: 10.1145/3290605.3300292
+hoffmann2018:
+  type: article
+  title: "On the Regulatory Framework for Last-Mile Delivery Robots"
+  author: ["Hoffmann, Thomas", "Prause, Gunnar"]
+  date: 2018
+  parent:
+    type: periodical
+    title: Machines
+    volume: 6
+    issue: 3
+  page-range: 33
+  serial-number:
+    doi: 10.3390/machines6030033
+ackerman2019:
+  type: web
+  title: "Lessons From My Standoff With an Autonomous Sidewalk Robot"
+  author: Ackerman, Emily
+  date: 2019-11-19
+  parent:
+    type: periodical
+    title: Bloomberg CityLab
+  url: https://www.bloomberg.com/news/articles/2019-11-19/why-tech-needs-more-designers-with-disabilities
+wesa2019:
+  type: web
+  title: "Food Delivery Robots Pulled From Pitt Campus After Backlash About Mobility"
+  author: Davis, Kathleen J.
+  date: 2019-10-22
+  parent:
+    type: periodical
+    title: 90.5 WESA
+  url: https://www.wesanews.org/identity-justice/2019-10-22/food-delivery-robots-pulled-from-pitt-campus-after-backlash-about-mobility
+seoulpilot:
+  type: web
+  title: "Demonstration of Autonomous Delivery Robots at COEX and Teheran-ro"
+  author: "Seoul Metropolitan Government"
+  date: 2022
+  url: https://english.seoul.go.kr/demonstration-of-autonomous-delivery-robots-at-coex-and-teheran-ro/
+yogiyo2025:
+  type: web
+  title: "Yogiyo expands robot delivery to Yeoksam (press release, in Korean)"
+  author: "Wedaehan Sangsang (Yogiyo)"
+  date: 2025-02-19
+  url: https://www.wesang.com/newsroom/press?nid=562
+yogiyo2026:
+  type: web
+  title: "[On site] 'Coming through': Yogiyo delivery robots roam Seoul Forest (요기요 배달로봇)"
+  author: Jang, Juyoung
+  date: 2026-06-11
+  parent:
+    type: periodical
+    title: Digital Daily
+  url: https://news.nate.com/view/20260611n25044
+efron1993:
+  type: book
+  title: An Introduction to the Bootstrap
+  author: ["Efron, Bradley", "Tibshirani, Robert J."]
+  date: 1993
+  publisher: Chapman & Hall
+  location: New York

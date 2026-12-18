@@ -1,0 +1,446 @@
+{
+ "fixture": false,
+ "file": "서울시 보도 통계자료_2025.xlsx",
+ "sheet": "특별시도 보도 세부현황(2025)",
+ "columns": "width = “폭(m)”, length = “연장(m)”, area = “면적(m2)”, manager = “관리기관”, route_no = “노선번호”, route = “노선명”, side = “방향”, section = “구간(위치)”, block = “블록 종류”, permeable = “투수”, year = “시공년도”",
+ "n": "5,348",
+ "total_km": "1,586",
+ "median_w": "4.0",
+ "p10_w": "2.5",
+ "p90_w": "6.0",
+ "pass": "91.4%",
+ "wait": "7.1%",
+ "narrow": "1.6%",
+ "pass0": "91%",
+ "wait0": "7%",
+ "narrow0": "2%",
+ "pass_km": "1,449",
+ "wait_km": "112",
+ "narrow_km": "25",
+ "below_wc": "2%",
+ "ge": {
+  "1.5": "99%",
+  "2.0": "98%",
+  "2.5": "91%",
+  "3.0": "85%"
+ },
+ "elastic": "40",
+ "elastic_range": "5–213",
+ "mc_med": "92%",
+ "mc_lo": "85%",
+ "mc_hi": "98%",
+ "mc_med_km": "1,456",
+ "sc_lo": "57%",
+ "sc_hi": "98%",
+ "wide_km": "1,449",
+ "wide_share": "91%",
+ "rule_lt_wc": "7%",
+ "rule_lt_ada": "5%",
+ "rule_lt_wc_d0": "0%",
+ "bays": "2,404",
+ "bay_area": "5,409",
+ "clean": [
+  [
+   "Rows in source file",
+   "5,677",
+   "1,710"
+  ],
+  [
+   "Width and length both recorded",
+   "5,349",
+   "1,586"
+  ],
+  [
+   "Length > 0 and width > 0",
+   "5,349",
+   "1,586"
+  ],
+  [
+   "Width 0.3-15 m, length <= 20 km",
+   "5,348",
+   "1,586"
+  ]
+ ],
+ "robust": [
+  [
+   "Baseline (length-weighted)",
+   "91.4%"
+  ],
+  [
+   "Segment count instead of length",
+   "91.4%"
+  ],
+  [
+   "Drop top and bottom 1 % of widths",
+   "91.9%"
+  ],
+  [
+   "Drop segments shorter than 10 m",
+   "91.4%"
+  ],
+  [
+   "Wheelchair 0.915 m (US ADA) instead of 1.2 m",
+   "92.3%"
+  ],
+  [
+   "No obstacle deduction (d = 0)",
+   "97.9%"
+  ],
+  [
+   "District-managed segments only",
+   "91.8%"
+  ]
+ ],
+ "robust_lo": "91%",
+ "robust_hi": "98%",
+ "year_cov": "100%",
+ "robust_title": "Weighting and outlier choices move the pass share by less than 1 percentage point; the wheelchair standard and furniture deduction move it by up to 7",
+ "robust_data_txt": "less than 1 percentage point",
+ "robust_std_pp": "7",
+ "short": "9%",
+ "short_km": "137",
+ "half_m": "86%",
+ "at_25": "5%",
+ "area_check": "For 96% of the 5,348 segments that also report an area, length × width matches the recorded area within 10%, which suggests the width column is the average paved width.",
+ "grid": [
+  [
+   "0.4",
+   "0",
+   "99%",
+   "1%",
+   "0%"
+  ],
+  [
+   "0.6",
+   "0",
+   "98%",
+   "2%",
+   "0%"
+  ],
+  [
+   "0.8",
+   "0",
+   "98%",
+   "2%",
+   "0%"
+  ],
+  [
+   "1.0",
+   "0",
+   "92%",
+   "7%",
+   "0%"
+  ],
+  [
+   "1.2",
+   "0",
+   "92%",
+   "8%",
+   "0%"
+  ],
+  [
+   "0.4",
+   "0.25",
+   "98%",
+   "1%",
+   "1%"
+  ],
+  [
+   "0.6",
+   "0.25",
+   "93%",
+   "7%",
+   "1%"
+  ],
+  [
+   "0.8",
+   "0.25",
+   "92%",
+   "7%",
+   "1%"
+  ],
+  [
+   "1.0",
+   "0.25",
+   "91%",
+   "8%",
+   "1%"
+  ],
+  [
+   "1.2",
+   "0.25",
+   "87%",
+   "13%",
+   "1%"
+  ],
+  [
+   "0.4",
+   "0.5",
+   "93%",
+   "6%",
+   "2%"
+  ],
+  [
+   "0.6",
+   "0.5",
+   "92%",
+   "6%",
+   "2%"
+  ],
+  [
+   "0.8",
+   "0.5",
+   "91%",
+   "7%",
+   "2%"
+  ],
+  [
+   "1.0",
+   "0.5",
+   "86%",
+   "12%",
+   "2%"
+  ],
+  [
+   "1.2",
+   "0.5",
+   "85%",
+   "13%",
+   "2%"
+  ],
+  [
+   "0.4",
+   "0.75",
+   "92%",
+   "6%",
+   "2%"
+  ],
+  [
+   "0.6",
+   "0.75",
+   "87%",
+   "11%",
+   "2%"
+  ],
+  [
+   "0.8",
+   "0.75",
+   "86%",
+   "12%",
+   "2%"
+  ],
+  [
+   "1.0",
+   "0.75",
+   "85%",
+   "13%",
+   "2%"
+  ],
+  [
+   "1.2",
+   "0.75",
+   "58%",
+   "40%",
+   "2%"
+  ],
+  [
+   "0.4",
+   "1",
+   "87%",
+   "6%",
+   "8%"
+  ],
+  [
+   "0.6",
+   "1",
+   "86%",
+   "6%",
+   "8%"
+  ],
+  [
+   "0.8",
+   "1",
+   "85%",
+   "7%",
+   "8%"
+  ],
+  [
+   "1.0",
+   "1",
+   "58%",
+   "34%",
+   "8%"
+  ],
+  [
+   "1.2",
+   "1",
+   "57%",
+   "35%",
+   "8%"
+  ]
+ ],
+ "grid_ada": [
+  [
+   "0.6",
+   "0",
+   "99%"
+  ],
+  [
+   "0.8",
+   "0",
+   "98%"
+  ],
+  [
+   "1.0",
+   "0",
+   "98%"
+  ],
+  [
+   "0.6",
+   "0.5",
+   "93%"
+  ],
+  [
+   "0.8",
+   "0.5",
+   "92%"
+  ],
+  [
+   "1.0",
+   "0.5",
+   "91%"
+  ],
+  [
+   "0.6",
+   "1",
+   "87%"
+  ],
+  [
+   "0.8",
+   "1",
+   "86%"
+  ],
+  [
+   "1.0",
+   "1",
+   "85%"
+  ]
+ ],
+ "gu_top": [
+  [
+   "Gwanak",
+   "68",
+   "3.0",
+   "100%",
+   "100%–100%"
+  ],
+  [
+   "Songpa",
+   "78",
+   "5.0",
+   "100%",
+   "100%–100%"
+  ],
+  [
+   "Jung",
+   "64",
+   "4.0",
+   "100%",
+   "100%–100%"
+  ],
+  [
+   "Seocho",
+   "89",
+   "5.5",
+   "100%",
+   "99%–100%"
+  ],
+  [
+   "Gangnam",
+   "112",
+   "5.0",
+   "99%",
+   "98%–100%"
+  ]
+ ],
+ "gu_bottom": [
+  [
+   "Gangbuk",
+   "44",
+   "2.8",
+   "84%",
+   "73%–93%"
+  ],
+  [
+   "Nowon",
+   "51",
+   "3.0",
+   "75%",
+   "63%–86%"
+  ],
+  [
+   "Yongsan",
+   "25",
+   "3.0",
+   "73%",
+   "62%–84%"
+  ],
+  [
+   "Guro",
+   "62",
+   "3.0",
+   "67%",
+   "55%–80%"
+  ],
+  [
+   "Seodaemun",
+   "42",
+   "3.0",
+   "65%",
+   "57%–73%"
+  ]
+ ],
+ "gu_count": 25,
+ "other_managers": "Seoul Facilities Corporation (15 km)",
+ "gu_hi": "Gwanak",
+ "gu_lo": "Seodaemun",
+ "gu_hi_s": "100%",
+ "gu_lo_s": "65%",
+ "gu_gap": "35",
+ "gu_lo_short": "35%",
+ "gu_hi_short": "0%",
+ "gu_title": "Passing room ranges from 65% of sidewalk length in Seodaemun to 100% in Gwanak, a 1.5-fold gap",
+ "years": [
+  [
+   "before 2000",
+   "156",
+   "3.0",
+   "89%",
+   "84%–93%"
+  ],
+  [
+   "2000-2009",
+   "587",
+   "4.0",
+   "93%",
+   "91%–95%"
+  ],
+  [
+   "2010-2019",
+   "466",
+   "4.0",
+   "92%",
+   "90%–94%"
+  ],
+  [
+   "2020 or later",
+   "372",
+   "3.3",
+   "89%",
+   "86%–91%"
+  ]
+ ],
+ "year_title": "Pass shares are similar for the newest and oldest segments: 89% (2020 or later) vs 89% (before 2000)",
+ "year_dir": "none",
+ "lead": ""
+}
