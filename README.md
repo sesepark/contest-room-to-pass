@@ -26,6 +26,3 @@ sh run.sh "서울시 보도 통계자료_2025.xlsx"
 | `paper/` | Typst source of the paper |
 
 The Monte Carlo range (85–98%) uses assumed distributions: furniture deduction uniform on 0–1.0 m, wheelchair path 0.915 or 1.2 m with equal chance. It is a range over scenarios, not a confidence interval.
-
-## AI use
-The analysis code and the paper text were written by an AI model (Claude Opus 5.5) and checked by other AI tools; see Appendix C of the paper. All figures are drawn by code from the data.
